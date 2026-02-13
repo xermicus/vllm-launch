@@ -1,10 +1,10 @@
 {
     "args": [
-        "--gpu-memory-utilization", "0.95",
+        "--gpu-memory-utilization", "0.90",
+        "--tensor-parallel-size", "4",
         "--served-model-name", "qwen3-coder-next",
         "--tool-call-parser", "qwen3_coder",
-        "--reasoning-parser", "qwen3_coder",
         "--enable-auto-tool-choice",
-        "--model", "/home/zion/hugginface/Qwen/Qwen3-Coder-Next"
+        "--model", "/home/neo/huggingface/Qwen"
     ]
 }
