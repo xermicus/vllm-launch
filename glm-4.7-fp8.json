@@ -1,0 +1,13 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.95",
+        "--tensor-parallel-size", "4",
+        "--speculative-config.method", "mtp",
+        "--speculative-config.num_speculative_tokens", "1",
+        "--served-model-name", "glm-4.7-fp8",
+        "--tool-call-parser", "glm47",
+        "--reasoning-parser", "glm45",
+        "--enable-auto-tool-choice",
+        "--model", "/home/neo/huggingface/zai/GLM-4.7-FP8"
+    ]
+}

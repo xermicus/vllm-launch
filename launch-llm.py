@@ -1,0 +1,69 @@
+#!/usr/bin/env -S uv run --pre
+
+import os
+import json
+
+os.nice(20)
+
+import sys
+from pathlib import Path
+from dataclasses import dataclass
+from jsonargparse import CLI
+
+cwd = Path(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(cwd)
+os.environ["TORCHINDUCTOR_CACHE_DIR"] = str(cwd / "compile_cache")
+os.environ["TORCH_CUDA_ARCH_LIST"] = "12.0"
+
+import torch
+
+torch.backends.fp32_precision = "tf32"
+torch.backends.cuda.matmul.fp32_precision = "tf32"
+torch.backends.cudnn.fp32_precision = "tf32"
+torch.backends.cudnn.conv.fp32_precision = "tf32"
+torch.backends.cudnn.rnn.fp32_precision = "tf32"
+
+import transformers
+import vllm
+import uvloop
+
+from vllm.entrypoints.utils import cli_env_setup
+from vllm.entrypoints.openai.api_server import run_server
+from vllm.entrypoints.openai.cli_args import make_arg_parser, validate_parsed_serve_args
+from vllm.utils.argparse_utils import FlexibleArgumentParser
+
+
+@dataclass(kw_only=True)
+class Args:
+    port: int = 9001
+    cfg: Path
+
+
+if __name__ == "__main__":
+    cmdline_args = CLI(Args, as_positional=False)
+    with open(cmdline_args.cfg, "r") as fp:
+        config = json.loads(fp.read())
+
+    cli_env_setup()
+    parser = FlexibleArgumentParser(
+        description="vLLM OpenAI-Compatible RESTful API server."
+    )
+    parser = make_arg_parser(parser)
+    # .venv/lib/python3.12/site-packages/vllm/engine/arg_utils.py
+    args = [
+        "--host",
+        "192.168.178.14",
+        "--port",
+        str(cmdline_args.port),
+        "--seed",
+        "234785107",
+        "--download-dir",
+        str(cwd / "download"),
+        "--enable-prefix-caching",
+        "--scheduling-policy",
+        "priority",
+    ]
+    args = args + config["args"]
+    args = parser.parse_args(args)
+    validate_parsed_serve_args(args)
+    uvloop.run(run_server(args))
