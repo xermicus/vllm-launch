@@ -1,0 +1,12 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.90",
+        "--tensor-parallel-size", "4",
+        "--served-model-name", "minimax-m2.5",
+        "--tool-call-parser", "minimax_m2",
+        "--reasoning-parser", "minimax_m2_append_think",
+        "--enable-auto-tool-choice",
+        "--trust-remote-code",
+        "--model", "/home/neo/huggingface/MiniMaxAI/MiniMax-M2.5"
+    ]
+}
