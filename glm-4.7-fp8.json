@@ -1,6 +1,7 @@
 {
     "args": [
         "--gpu-memory-utilization", "0.95",
+        "--max-model-len", "32768",
         "--tensor-parallel-size", "4",
         "--speculative-config.method", "mtp",
         "--speculative-config.num_speculative_tokens", "1",
