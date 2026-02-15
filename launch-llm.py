@@ -14,7 +14,7 @@ cwd = Path(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(cwd)
 os.environ["TORCHINDUCTOR_CACHE_DIR"] = str(cwd / "compile_cache")
 os.environ["TORCH_CUDA_ARCH_LIST"] = "12.0"
-
+os.environ["VLLM_SLEEP_WHEN_IDLE"] = "1"
 
 import torch
 
@@ -53,7 +53,7 @@ if __name__ == "__main__":
     # .venv/lib/python3.12/site-packages/vllm/engine/arg_utils.py
     args = [
         "--host",
-        "192.168.178.14",
+        "0.0.0.0",
         "--port",
         str(cmdline_args.port),
         "--seed",
