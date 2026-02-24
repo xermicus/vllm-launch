@@ -7,8 +7,9 @@
         "--attention-backend", "triton",
         "--moe-runner-backend", "flashinfer_cutlass",
         "--trust-remote-code",
-	"--tool-call-parser", "qwen3_coder",
-	"--reasoning-parser", "qwen3",
+        "--tool-call-parser", "qwen3_coder",
+        "--reasoning-parser", "qwen3",
+        "--disable-custom-all-reduce",
         "--model-path", "/home/neo/huggingface/nvidia/Qwen3.5-397B-A17B-NVFP4"
     ]
 }
