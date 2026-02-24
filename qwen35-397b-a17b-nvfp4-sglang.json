@@ -26,6 +26,8 @@
         "--attention-backend", "triton",
         "--trust-remote-code",
         "--disable-cuda-graph",
+	"--tool-call-parser", "qwen3_coder",
+	"--reasoning-parser", "qwen3",
         "--moe-runner-backend", "flashinfer_cutlass",
         "--model-path", "/home/neo/huggingface/nvidia/Qwen3.5-397B-A17B-NVFP4"
     ]
