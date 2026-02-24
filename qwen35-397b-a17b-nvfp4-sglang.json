@@ -1,34 +1,14 @@
 {
-    "_notes": [
-        "STATUS: WORKING on RTX PRO 6000 Blackwell Max-Q (SM 120 / compute capability 12.0)",
-        "",
-        "Fix (2026-02-24): FlashInfer 0.6.4 + --moe-runner-backend flashinfer_cutlass",
-        "",
-        "The root cause was that sglang's MoE auto-selection only resolves to flashinfer_trtllm",
-        "when is_sm100_supported() is True. SM 120 != SM 100, so the MoE backend stayed as 'auto'",
-        "and fell through to sgl_kernel cutlass_moe_fp4 which only has sm90/sm100 binaries.",
-        "",
-        "The fix is to explicitly set --moe-runner-backend flashinfer_cutlass which uses",
-        "FlashInfer's own CUTLASS fused MoE kernel instead of sgl_kernel's. FlashInfer 0.6.4",
-        "(released 2026-02-19) added FP4 GEMM tile configs for SM 120, making this path work.",
-        "",
-        "Performance: ~22-23 tok/s decode, ~57 GB per GPU across 4x RTX PRO 6000",
-        "CUDA graphs disabled (--disable-cuda-graph) to avoid NaN issues on SM 120",
-        "NCCL_P2P_DISABLE=1 required for RTX PRO 6000 tensor parallelism (sglang #15181)",
-        "",
-        "launch-sglang.py requires: flashinfer-python==0.6.4, flashinfer-cubin==0.6.4"
-    ],
     "args": [
         "--mem-fraction-static", "0.90",
         "--tensor-parallel-size", "4",
         "--served-model-name", "qwen3.5-nvfp4",
         "--quantization", "modelopt_fp4",
         "--attention-backend", "triton",
+        "--moe-runner-backend", "flashinfer_cutlass",
         "--trust-remote-code",
-        "--disable-cuda-graph",
 	"--tool-call-parser", "qwen3_coder",
 	"--reasoning-parser", "qwen3",
-        "--moe-runner-backend", "flashinfer_cutlass",
         "--model-path", "/home/neo/huggingface/nvidia/Qwen3.5-397B-A17B-NVFP4"
     ]
 }
