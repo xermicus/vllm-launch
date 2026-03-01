@@ -9,6 +9,7 @@
 #     "sglang @ git+https://github.com/sgl-project/sglang.git@main#subdirectory=python",
 #     "sgl-kernel @ https://github.com/sgl-project/whl/releases/download/v0.3.21/sgl_kernel-0.3.21%2Bcu130-cp312-abi3-manylinux2014_x86_64.whl",
 #     "flashinfer-python==0.6.4",
+#     "flashinfer-jit-cache==0.6.4",
 # ]
 #
 # [tool.uv]
@@ -21,6 +22,7 @@
 #     "sgl-kernel @ https://github.com/sgl-project/whl/releases/download/v0.3.21/sgl_kernel-0.3.21%2Bcu130-cp312-abi3-manylinux2014_x86_64.whl",
 #     "flashinfer-python==0.6.4",
 #     "flashinfer-cubin==0.6.4",
+#     "flashinfer-jit-cache==0.6.4",
 #     "nvidia-cudnn-cu13>=9.15",
 # ]
 #
