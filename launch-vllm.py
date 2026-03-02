@@ -63,6 +63,8 @@ if __name__ == "__main__":
         "--enable-prefix-caching",
         "--scheduling-policy",
         "priority",
+        "--disable-access-log-for-endpoints",
+        "/health,/metrics,/ping"
     ]
     args = args + config["args"]
     args = parser.parse_args(args)
