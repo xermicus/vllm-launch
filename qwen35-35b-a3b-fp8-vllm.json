@@ -1,0 +1,15 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.95",
+        "--tensor-parallel-size", "1",
+        "--data-parallel-size", "4",
+        "--data-parallel-size-local", "4",
+        "--served-model-name", "qwen3.5-35b-fp8",
+        "--reasoning-parser", "qwen3",
+        "--tool-call-parser", "qwen3_coder",
+        "--max-model-len", "262144",
+        "--enable-auto-tool-choice",
+        "--trust-remote-code",
+        "--model", "/home/neo/huggingface/Qwen/Qwen3.5-35B-A3B-FP8"
+    ]
+}
