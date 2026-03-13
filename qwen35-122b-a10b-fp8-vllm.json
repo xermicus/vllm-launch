@@ -1,13 +1,12 @@
 {
     "args": [
         "--gpu-memory-utilization", "0.90",
-        "--tensor-parallel-size", "2",
-	"--data-parallel-size", "2",
+        "--tensor-parallel-size", "4",
+	"--data-parallel-size", "1",
         "--served-model-name", "qwen3.5-122b-fp8",
         "--reasoning-parser", "qwen3",
         "--tool-call-parser", "qwen3_coder",
 	"--max-model-len", "262144",
-	"--speculative-config", "{\"method\":\"qwen3_next_mtp\",\"num_speculative_tokens\":4}",
         "--enable-auto-tool-choice",
         "--trust-remote-code",
         "--model", "/home/neo/huggingface/Qwen/Qwen3.5-122B-A10B-FP8"
