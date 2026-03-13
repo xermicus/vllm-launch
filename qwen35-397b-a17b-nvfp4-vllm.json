@@ -3,10 +3,10 @@
         "--gpu-memory-utilization", "0.80",
         "--tensor-parallel-size", "4",
         "--served-model-name", "qwen3.5-nvfp4",
-	"--reasoning-parser", "qwen3",
+        "--reasoning-parser", "qwen3",
         "--tool-call-parser", "qwen3_coder",
-	"--max-model-len", "262144",
-	"--no-async-scheduling",
+        "--max-model-len", "262144",
+        "--max-num-seqs", "12",
         "--enable-auto-tool-choice",
         "--trust-remote-code",
         "--model", "/home/neo/huggingface/nvidia/Qwen3.5-397B-A17B-NVFP4"
