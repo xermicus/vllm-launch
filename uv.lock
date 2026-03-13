@@ -903,6 +903,16 @@ wheels = [
 ]
 
 [[package]]
+name = "kaldi-native-fbank"
+version = "1.22.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/2c/84076b352107ce12d56f28c313f1aca1be332d953dd96aec7b84976e6d53/kaldi-native-fbank-1.22.3.tar.gz", hash = "sha256:387bf87225c6b83c93ae652eeaef1b4d531994b6e398e7a77189de340674f9af", size = 71013, upload-time = "2025-10-09T02:31:21.487Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/43/28/6f4fd8953c0b3f30de4526fd024095032abcdc25b6736c77a891687c604e/kaldi_native_fbank-1.22.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:f5a44b4a83cf9bf13d3f77858928068b06d3ec2238c27ff2e39393fbf7749c9f", size = 298887, upload-time = "2025-10-09T02:30:53.739Z" },
+    { url = "https://files.pythonhosted.org/packages/84/90/01ef7331c52b1eaf9916f3f7a535155aac2e9e2ddad12a141613d92758c7/kaldi_native_fbank-1.22.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:f16e74372fe9e20abb4183f98a8e2288d5ee4c48d04d94b6160311170e007661", size = 322002, upload-time = "2025-10-09T02:30:13.04Z" },
+]
+
+[[package]]
 name = "kiwisolver"
 version = "1.4.10rc0"
 source = { registry = "https://pypi.org/simple" }
@@ -1561,15 +1571,15 @@ wheels = [
 
 [[package]]
 name = "opentelemetry-semantic-conventions-ai"
-version = "0.4.14"
+version = "0.4.15"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-sdk", marker = "sys_platform == 'linux'" },
     { name = "opentelemetry-semantic-conventions", marker = "sys_platform == 'linux'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/74/33/f77151a8c9bf93094074533ea751305e9f3fec1a4197b0f218d09cb8dce2/opentelemetry_semantic_conventions_ai-0.4.14.tar.gz", hash = "sha256:0495774011933010db7dbfa5111a2fa649edeedef922e39c898154c81eae89d8", size = 18418, upload-time = "2026-02-22T20:25:34.42Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/75/455c15f8360b475dd31101a87eab316420388486f7941bf019cbf4e63d5b/opentelemetry_semantic_conventions_ai-0.4.15.tar.gz", hash = "sha256:12de172d1e11d21c6e82bbf578c7e8a713589a7fda76af9ed785632564a28b81", size = 18595, upload-time = "2026-03-02T15:36:50.254Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/d5/cdc62ce0f7357cd91682bb1e31d7a68a3c0da5abdbd8c69ffa9aec555f1b/opentelemetry_semantic_conventions_ai-0.4.14-py3-none-any.whl", hash = "sha256:218e0bf656b1d459c5bc608e2a30272b7ab0a4a5b69c1bd5b659c3918f4ad144", size = 5824, upload-time = "2026-02-22T20:25:33.307Z" },
+    { url = "https://files.pythonhosted.org/packages/12/49/819fb212386f77cfd93f81bd916d674f0e735f87c8ac2262ed14e3b852c2/opentelemetry_semantic_conventions_ai-0.4.15-py3-none-any.whl", hash = "sha256:011461f1fba30f27035c49ab3b8344367adc72da0a6c8d3c7428303c6779edc9", size = 5999, upload-time = "2026-03-02T15:36:51.44Z" },
 ]
 
 [[package]]
@@ -1930,6 +1940,21 @@ wheels = [
 ]
 
 [[package]]
+name = "quack-kernels"
+version = "0.2.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "apache-tvm-ffi", marker = "sys_platform == 'linux'" },
+    { name = "nvidia-cutlass-dsl", marker = "sys_platform == 'linux'" },
+    { name = "torch", marker = "sys_platform == 'linux'" },
+    { name = "torch-c-dlpack-ext", marker = "sys_platform == 'linux'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/08/2f/6939df73a2d7bb3f7c8c011fa805857c902411fb3e04d053f05eaff19ae0/quack_kernels-0.2.9.tar.gz", hash = "sha256:d89979993f44ae321b202e9fc0c6b1fa6acc1d08b019413f5f792118b920ee39", size = 159051, upload-time = "2026-02-14T17:04:35.717Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f6/48/dc2581fea7d8b855af6b7b9cfe2957074851d7cbc60e015a9fb8d6fc2469/quack_kernels-0.2.9-py3-none-any.whl", hash = "sha256:089d630d28d1ebc02150c39007716ed6a0ab46a9502ead0a89ee6d86309f201f", size = 163417, upload-time = "2026-02-14T17:04:34.646Z" },
+]
+
+[[package]]
 name = "ray"
 version = "2.53.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2284,6 +2309,19 @@ wheels = [
 ]
 
 [[package]]
+name = "torch-c-dlpack-ext"
+version = "0.1.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "torch", marker = "sys_platform == 'linux'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/37/de/921b6491efce5c389a5ef9bbed3d2d6660005840dae488124173180859ab/torch_c_dlpack_ext-0.1.5.tar.gz", hash = "sha256:d06f0357d575d22a168cc77acb9020fc4bae30968ceb6718a055dcbe92bacabe", size = 12913, upload-time = "2026-01-12T11:25:08.484Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/87/06/8d760997307a5c3be4384424667bf31aae0a42060838c532c7d846516175/torch_c_dlpack_ext-0.1.5-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3562ee411258676f9c38b8ad39306d1c8d027b6a86f6a87c920d2d009a9d1510", size = 443069, upload-time = "2026-01-12T11:24:45.451Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/79/a914539b4785f3e44f891aa012a886edb8bc10fe081c440981c57543ce21/torch_c_dlpack_ext-0.1.5-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e6f9da4bb9af70e27facc777458be62e10dbbbddda7672d16138db0553c5a524", size = 897846, upload-time = "2026-01-12T11:24:48.168Z" },
+]
+
+[[package]]
 name = "torchaudio"
 version = "2.10.0+cu130"
 source = { registry = "https://download.pytorch.org/whl/cu130" }
@@ -2429,8 +2467,8 @@ wheels = [
 
 [[package]]
 name = "vllm"
-version = "0.16.0rc2.dev501+g6042e66cd.cu130"
-source = { url = "https://wheels.vllm.ai/6042e66cd5304fc043d96aaa0c22d56f939af320/vllm-0.16.0rc2.dev501%2Bg6042e66cd.cu130-cp38-abi3-manylinux_2_35_x86_64.whl" }
+version = "0.17.0+cu130"
+source = { url = "https://wheels.vllm.ai/b31e9326a7d9394aab8c767f8ebe225c65594b60/vllm-0.17.0%2Bcu130-cp38-abi3-manylinux_2_35_x86_64.whl" }
 dependencies = [
     { name = "aiohttp", marker = "sys_platform == 'linux'" },
     { name = "anthropic", marker = "sys_platform == 'linux'" },
@@ -2449,6 +2487,7 @@ dependencies = [
     { name = "grpcio", marker = "sys_platform == 'linux'" },
     { name = "grpcio-reflection", marker = "sys_platform == 'linux'" },
     { name = "ijson", marker = "sys_platform == 'linux'" },
+    { name = "kaldi-native-fbank", marker = "sys_platform == 'linux'" },
     { name = "lark", marker = "sys_platform == 'linux'" },
     { name = "llguidance", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'arm64' and sys_platform == 'linux') or (platform_machine == 'ppc64le' and sys_platform == 'linux') or (platform_machine == 's390x' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')" },
     { name = "lm-format-enforcer", marker = "sys_platform == 'linux'" },
@@ -2459,6 +2498,7 @@ dependencies = [
     { name = "ninja", marker = "sys_platform == 'linux'" },
     { name = "numba", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
+    { name = "nvidia-cutlass-dsl", marker = "sys_platform == 'linux'" },
     { name = "openai", marker = "sys_platform == 'linux'" },
     { name = "openai-harmony", marker = "sys_platform == 'linux'" },
     { name = "opencv-python-headless", marker = "sys_platform == 'linux'" },
@@ -2479,6 +2519,7 @@ dependencies = [
     { name = "python-json-logger", marker = "sys_platform == 'linux'" },
     { name = "pyyaml", marker = "sys_platform == 'linux'" },
     { name = "pyzmq", marker = "sys_platform == 'linux'" },
+    { name = "quack-kernels", marker = "sys_platform == 'linux'" },
     { name = "ray", extra = ["cgraph"], marker = "sys_platform == 'linux'" },
     { name = "regex", marker = "sys_platform == 'linux'" },
     { name = "requests", marker = "sys_platform == 'linux'" },
@@ -2498,7 +2539,7 @@ dependencies = [
     { name = "xgrammar", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'arm64' and sys_platform == 'linux') or (platform_machine == 'ppc64le' and sys_platform == 'linux') or (platform_machine == 's390x' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')" },
 ]
 wheels = [
-    { url = "https://wheels.vllm.ai/6042e66cd5304fc043d96aaa0c22d56f939af320/vllm-0.16.0rc2.dev501%2Bg6042e66cd.cu130-cp38-abi3-manylinux_2_35_x86_64.whl", hash = "sha256:daf4f3cdde60772b9dc70946d0e5f76fb9417b4e6905c1aeaffec6592cc90a6a" },
+    { url = "https://wheels.vllm.ai/b31e9326a7d9394aab8c767f8ebe225c65594b60/vllm-0.17.0%2Bcu130-cp38-abi3-manylinux_2_35_x86_64.whl", hash = "sha256:a59de5d7bde73b49b0c28a574ec0ab3ecd984ab76e097a15e2afa6639b75e517" },
 ]
 
 [package.metadata]
@@ -2523,6 +2564,7 @@ requires-dist = [
     { name = "grpcio-reflection" },
     { name = "helion", marker = "extra == 'helion'" },
     { name = "ijson" },
+    { name = "kaldi-native-fbank", specifier = ">=1.18.7" },
     { name = "lark", specifier = "==1.2.2" },
     { name = "librosa", marker = "extra == 'audio'" },
     { name = "llguidance", marker = "platform_machine == 'aarch64' or platform_machine == 'arm64' or platform_machine == 'ppc64le' or platform_machine == 's390x' or platform_machine == 'x86_64'", specifier = ">=1.3.0,<1.4.0" },
@@ -2536,7 +2578,8 @@ requires-dist = [
     { name = "ninja" },
     { name = "numba", specifier = "==0.61.2" },
     { name = "numpy" },
-    { name = "openai", specifier = ">=1.99.1" },
+    { name = "nvidia-cutlass-dsl", specifier = ">=4.4.0.dev1" },
+    { name = "openai", specifier = ">=1.99.1,<2.25.0" },
     { name = "openai-harmony", specifier = ">=0.0.3" },
     { name = "opencv-python-headless", specifier = ">=4.13.0" },
     { name = "opentelemetry-api", specifier = ">=1.27.0" },
@@ -2552,6 +2595,7 @@ requires-dist = [
     { name = "partial-json-parser" },
     { name = "petit-kernel", marker = "extra == 'petit-kernel'" },
     { name = "pillow" },
+    { name = "plotly", marker = "extra == 'bench'" },
     { name = "prometheus-client", specifier = ">=0.18.0" },
     { name = "prometheus-fastapi-instrumentator", specifier = ">=7.0.0" },
     { name = "protobuf", specifier = ">=5.29.6,!=6.30.*,!=6.31.*,!=6.32.*,!=6.33.0.*,!=6.33.1.*,!=6.33.2.*,!=6.33.3.*,!=6.33.4.*" },
@@ -2562,6 +2606,7 @@ requires-dist = [
     { name = "python-json-logger" },
     { name = "pyyaml" },
     { name = "pyzmq", specifier = ">=25.0.0" },
+    { name = "quack-kernels", specifier = ">=0.2.7" },
     { name = "ray", extras = ["cgraph"], specifier = ">=2.48.0" },
     { name = "regex" },
     { name = "requests", specifier = ">=2.26.0" },
@@ -2612,7 +2657,7 @@ requires-dist = [
     { name = "mistral-common", specifier = ">=1.8.6" },
     { name = "pandas", specifier = ">=3.0.0rc1" },
     { name = "torch", specifier = "==2.10.0" },
-    { name = "vllm", url = "https://wheels.vllm.ai/6042e66cd5304fc043d96aaa0c22d56f939af320/vllm-0.16.0rc2.dev501%2Bg6042e66cd.cu130-cp38-abi3-manylinux_2_35_x86_64.whl" },
+    { name = "vllm", url = "https://wheels.vllm.ai/b31e9326a7d9394aab8c767f8ebe225c65594b60/vllm-0.17.0%2Bcu130-cp38-abi3-manylinux_2_35_x86_64.whl" },
 ]
 
 [[package]]
