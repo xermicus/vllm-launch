@@ -1,0 +1,16 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.80",
+        "--tensor-parallel-size", "4",
+        "--served-model-name", "nemotron-super-nvfp4",
+        "--reasoning-parser", "super_v3",
+	"--reasoning-parser-plugin", "./super_v3_reasoning_parser.py",
+        "--tool-call-parser", "qwen3_coder",
+        "--max-model-len", "262144",
+        "--max-num-seqs", "512",
+        "--enable-auto-tool-choice",
+        "--trust-remote-code",
+	"--enable-chunked-prefill",
+        "--model", "/home/neo/huggingface/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+    ]
+}
