@@ -1,0 +1,15 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.80",
+        "--tensor-parallel-size", "4",
+        "--served-model-name", "qwen3.5-awq",
+        "--reasoning-parser", "qwen3",
+        "--tool-call-parser", "qwen3_coder",
+        "--max-model-len", "262144",
+        "--max-num-seqs", "12",
+        "--enable-auto-tool-choice",
+        "--dtype", "float16",
+        "--quantization", "awq_marlin",
+        "--model", "/home/neo/huggingface/QuantTrio/Qwen3.5-397B-A17B-AWQ"
+    ]
+}
