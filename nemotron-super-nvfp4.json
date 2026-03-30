@@ -6,7 +6,7 @@
         "--reasoning-parser", "super_v3",
 	"--reasoning-parser-plugin", "./super_v3_reasoning_parser.py",
         "--tool-call-parser", "qwen3_coder",
-        "--max-model-len", "262144",
+        "--max-model-len", "1M",
         "--max-num-seqs", "512",
         "--enable-auto-tool-choice",
         "--trust-remote-code",
