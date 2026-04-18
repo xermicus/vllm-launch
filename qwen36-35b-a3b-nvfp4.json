@@ -1,0 +1,14 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.2",
+        "--tensor-parallel-size", "4",
+        "--served-model-name", "qwen36-nvfp4",
+        "--reasoning-parser", "qwen3",
+        "--tool-call-parser", "qwen3_coder",
+        "--moe-backend", "flashinfer_cutlass",
+        "--max-model-len", "262144",
+        "--enable-auto-tool-choice",
+        "--trust-remote-code",
+        "--model", "RedHatAI/Qwen3.6-35B-A3B-NVFP4"
+    ]
+}
