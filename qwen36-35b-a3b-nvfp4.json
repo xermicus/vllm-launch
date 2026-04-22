@@ -1,6 +1,6 @@
 {
     "args": [
-        "--gpu-memory-utilization", "0.2",
+        "--gpu-memory-utilization", "0.175",
         "--tensor-parallel-size", "4",
         "--served-model-name", "qwen36-nvfp4",
         "--reasoning-parser", "qwen3",
