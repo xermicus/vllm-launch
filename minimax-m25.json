@@ -1,6 +1,6 @@
 {
     "args": [
-        "--gpu-memory-utilization", "0.78",
+        "--gpu-memory-utilization", "0.59",
         "--tensor-parallel-size", "4",
         "--served-model-name", "minimax-m2.5",
         "--tool-call-parser", "minimax_m2",
