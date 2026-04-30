@@ -11,7 +11,7 @@
         "--served-model-name", "minimax-m2.7-nvfp4",
         "--quantization", "modelopt_fp4",
         "--attention-backend", "triton",
-        "--moe-runner-backend", "flashinfer_cutlass",
+        "--moe-runner-backend", "deep_gemm",
         "--trust-remote-code",
         "--tool-call-parser", "minimax-m2",
         "--reasoning-parser", "minimax",
