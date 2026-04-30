@@ -1,12 +1,15 @@
 {
     "args": [
-        "--gpu-memory-utilization", "0.25",
-        "--tensor-parallel-size", "4",
+        "--gpu-memory-utilization", "0.6",
+        "--tensor-parallel-size", "2",
         "--served-model-name", "qwen36-27b",
         "--reasoning-parser", "qwen3",
         "--tool-call-parser", "qwen3_coder",
         "--max-model-len", "262144",
         "--enable-auto-tool-choice",
+        "--enable-prefix-caching",
+        "--attention-backend", "flashinfer",
+        "--max-num-batched-tokens", "100000",
         "--trust-remote-code",
         "--model", "Qwen/Qwen3.6-27B-FP8"
     ]

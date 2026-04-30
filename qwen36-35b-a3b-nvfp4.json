@@ -1,8 +1,13 @@
 {
+    "env": {
+        "VLLM_USE_FLASHINFER_MOE_FP4": "1",
+        "VLLM_FLASHINFER_MOE_BACKEND": "throughput",
+        "VLLM_NVFP4_GEMM_BACKEND": "flashinfer-cutlass"
+    },
     "args": [
-        "--gpu-memory-utilization", "0.175",
+        "--gpu-memory-utilization", "0.3",
         "--tensor-parallel-size", "4",
-        "--served-model-name", "qwen36-nvfp4",
+        "--served-model-name", "qwen36-35b",
         "--reasoning-parser", "qwen3",
         "--tool-call-parser", "qwen3_coder",
         "--moe-backend", "flashinfer_cutlass",
