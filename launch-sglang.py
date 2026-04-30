@@ -59,6 +59,9 @@ if __name__ == "__main__":
     with open(cmdline_args.cfg, "r") as fp:
         config = json.loads(fp.read())
 
+    for k, v in config.get("env", {}).items():
+        os.environ[k] = v
+
     from sglang.srt.server_args import prepare_server_args
     from sglang.launch_server import run_server
 

@@ -340,8 +340,8 @@ dependencies = [
 ]
 wheels = [
     { url = "https://download.pytorch.org/whl/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", upload-time = "2026-01-21T18:06:59Z" },
-    { url = "https://download.pytorch.org/whl/cu130/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", upload-time = "2026-01-21T18:13:24Z" },
-    { url = "https://download.pytorch.org/whl/cu130/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", upload-time = "2026-01-21T18:13:24Z" },
+    { url = "https://download.pytorch.org/whl/cu130/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b899e5a513c11eaa18648f9bf5265d8de2a93f76ef66a6bfca0a2887303965cd", upload-time = "2026-04-27T19:38:19Z" },
+    { url = "https://download.pytorch.org/whl/cu130/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cf41d9e69019939aa15296fa66ea7d3fdb8d2c6383f729f4b1156c8b37808a06", upload-time = "2026-04-27T19:38:20Z" },
     { url = "https://download.pytorch.org/whl/cuda_bindings-13.0.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", upload-time = "2026-01-21T18:07:07Z" },
 ]
 
@@ -432,7 +432,7 @@ wheels = [
 [[package]]
 name = "deep-gemm"
 version = "2.5.0+local"
-source = { git = "https://github.com/deepseek-ai/DeepGEMM.git?rev=main#891d57b4db1071624b5c8fa0d1e51cb317fa709f" }
+source = { git = "https://github.com/jasl/DeepGEMM.git?rev=sm120#7a7a41a1bac7dacabe74057e7600e59f98f85bce" }
 
 [[package]]
 name = "depyf"
@@ -2485,8 +2485,8 @@ wheels = [
 
 [[package]]
 name = "vllm"
-version = "0.20.1rc1.dev2+gc245d35ff.cu132"
-source = { git = "https://github.com/vllm-project/vllm.git?rev=main#c245d35ff467bb3e9a73fcb3c4b02e6c7a3d2964" }
+version = "0.1.dev16225+g737c700bc.cu132"
+source = { git = "https://github.com/jasl/vllm.git?rev=ds4-sm120#737c700bcb45c14f3519ee49f491b08474b5585e" }
 dependencies = [
     { name = "aiohttp", marker = "sys_platform == 'linux'" },
     { name = "anthropic", marker = "sys_platform == 'linux'" },
@@ -2578,13 +2578,13 @@ dependencies = [
 requires-dist = [
     { name = "apache-tvm-ffi", specifier = ">=0.1.0b11" },
     { name = "build", specifier = ">=1.3.0" },
-    { name = "deep-gemm", git = "https://github.com/deepseek-ai/DeepGEMM.git?rev=main" },
+    { name = "deep-gemm", git = "https://github.com/jasl/DeepGEMM.git?rev=sm120" },
     { name = "jsonargparse", specifier = ">=4.40.1" },
     { name = "matplotlib", specifier = ">=3.10.8" },
     { name = "mistral-common", specifier = ">=1.8.6" },
     { name = "pandas", specifier = ">=3.0.0rc1" },
     { name = "torch", specifier = "==2.11.0" },
-    { name = "vllm", git = "https://github.com/vllm-project/vllm.git?rev=main" },
+    { name = "vllm", git = "https://github.com/jasl/vllm.git?rev=ds4-sm120" },
 ]
 
 [[package]]

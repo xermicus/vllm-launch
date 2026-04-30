@@ -7,12 +7,12 @@ dependencies = [
     "build>=1.3.0",
     "jsonargparse>=4.40.1",
     "torch==2.11.0",
-    "vllm @ git+https://github.com/vllm-project/vllm.git@main",
+    "vllm @ git+https://github.com/jasl/vllm.git@ds4-sm120",
     "apache-tvm-ffi>=0.1.0b11",
     "matplotlib>=3.10.8",
     "pandas>=3.0.0rc1",
     "mistral_common>=1.8.6",
-    "deep_gemm @ git+https://github.com/deepseek-ai/DeepGEMM.git@main",
+    "deep_gemm @ git+https://github.com/jasl/DeepGEMM.git@sm120",
 ]
 
 requires-python = "== 3.12.10"

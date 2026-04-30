@@ -1,0 +1,22 @@
+{
+    "env": {
+        "CUDA_VISIBLE_DEVICES": "2,3"
+    },
+    "args": [
+        "--mem-fraction-static", "0.90",
+        "--context-length", "196608",
+        "--max-prefill-tokens", "8192",
+        "--max-running-requests", "16",
+        "--tensor-parallel-size", "2",
+        "--served-model-name", "minimax-m2.7-nvfp4",
+        "--quantization", "modelopt_fp4",
+        "--attention-backend", "triton",
+        "--moe-runner-backend", "flashinfer_cutlass",
+        "--trust-remote-code",
+        "--tool-call-parser", "minimax-m2",
+        "--reasoning-parser", "minimax",
+        "--disable-custom-all-reduce",
+        "--kv-cache-dtype", "fp8_e5m2",
+        "--model-path", "/home/neo/huggingface/lukealonso/MiniMax-M2.7-NVFP4"
+    ]
+}
