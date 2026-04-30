@@ -1,0 +1,13 @@
+{
+    "args": [
+        "--gpu-memory-utilization", "0.80",
+        "--tensor-parallel-size", "4",
+        "--served-model-name", "mm35",
+        "--reasoning-parser", "mistral",
+        "--tool-call-parser", "mistral",
+        "--max-num-seqs", "128",
+        "--max-num-batched-tokens", "16384",
+        "--enable-auto-tool-choice",
+        "--model", "/home/neo/huggingface/mistralai/Mistral-Medium-3.5-128B"
+    ]
+}

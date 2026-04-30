@@ -11,6 +11,6 @@
         "--attention-backend", "flashinfer",
         "--max-num-batched-tokens", "100000",
         "--trust-remote-code",
-        "--model", "Qwen/Qwen3.6-27B-FP8"
+        "--model", "/home/neo/huggingface/Qwen/Qwen3.6-27B-FP8"
     ]
 }
