@@ -15,8 +15,8 @@ os.chdir(cwd)
 os.environ["TORCHINDUCTOR_CACHE_DIR"] = str(cwd / "compile_cache")
 os.environ["TORCH_CUDA_ARCH_LIST"] = "12.0"
 os.environ["VLLM_SLEEP_WHEN_IDLE"] = "1"
-# nvcc (CUDA 13.2) cannot parse gcc 16's libstdc++ headers (deducing-this, __builtin_is_virtual_base_of); pin runtime JITs (flashinfer, etc.) to the bundled gcc 15.
-os.environ["NVCC_PREPEND_FLAGS"] = f"-ccbin {cwd / 'gcc-15/usr/bin/g++'}"
+# nvcc (CUDA 13.2) cannot parse gcc 16's libstdc++ headers (deducing-this, __builtin_is_virtual_base_of); pin runtime JITs (flashinfer, etc.) to gcc-15 at /opt/gcc-15.
+os.environ["NVCC_PREPEND_FLAGS"] = "-ccbin /opt/gcc-15/usr/bin/g++"
 
 import torch
 
