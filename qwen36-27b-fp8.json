@@ -10,7 +10,9 @@
         "--enable-prefix-caching",
         "--attention-backend", "flashinfer",
         "--max-num-batched-tokens", "100000",
+        "--kv-cache-dtype", "fp8",
         "--trust-remote-code",
+        "--speculative-config", "{\"method\":\"qwen3_next_mtp\",\"num_speculative_tokens\":4}",
         "--model", "/home/neo/huggingface/Qwen/Qwen3.6-27B-FP8"
     ]
 }
