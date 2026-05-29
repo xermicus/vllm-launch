@@ -2,6 +2,10 @@
 
 vLLM workspace for serving LLMs as OpenAI-compatible API servers over LAN. Runs on a NVIDIA multi-GPU setup.
 
+> **Note**
+> Arch Linux currently ships GCC 16 and CUDA 13, which is an incompatible combination.
+> Workaround: Install the `gcc15` or keep a gcc 15 install at `/opt/gcc-15/usr/bin/g++`.
+
 ## Obtaining models
 
 A main feature of this script is that you control where you want to store the models.
@@ -13,8 +17,6 @@ hf download --local-dir /home/neo/models/MiniMaxAI/MiniMax-M2.7 MiniMaxAI/MiniMa
 ```
 
 Then you just edit the config JSON files with the model path.
-
-~~
 
 ## Running
 
